@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Apply — CDL A Driver</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <img src="logo.png" alt="FF Solution logo" class="logo">
+    <div class="brand"><div class="brand-title">Driver Application — CDL A</div></div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>CDL A Driver Application</h2>
+      <p>Only CDL A applicants. Fill the form and upload your CDL front/back + Medical card.</p>
+
+      <form action="https://formsubmit.co/ziyodaliyevshaxriyor@gmail.com" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="_subject" value="New CDL-A Application from Website">
+        <input type="hidden" name="_captcha" value="false">
+        <label>Full name<br><input type="text" name="name" required></label><br><br>
+        <label>Phone<br><input type="tel" name="phone" required></label><br><br>
+        <label>Email<br><input type="email" name="email" required></label><br><br>
+        <label>Experience (years)<br><input type="number" name="experience" min="0" required></label><br><br>
+        <label>Truck (Manual / Automatic)<br><input type="text" name="transmission"></label><br><br>
+        <label>State<br><input type="text" name="state"></label><br><br>
+
+        <label>CDL A — Front (upload)<br><input type="file" name="cdl_front" accept="image/*,application/pdf" required></label><br><br>
+        <label>CDL A — Back (upload)<br><input type="file" name="cdl_back" accept="image/*,application/pdf" required></label><br><br>
+        <label>Medical Card (upload)<br><input type="file" name="medical" accept="image/*,application/pdf" required></label><br><br>
+
+        <button type="submit" class="btn-apply">Send Application</button>
+      </form>
+
+      <p class="note">After submit you'll get a confirmation page from FormSubmit.</p>
+    </section>
+  </main>
+</body>
+</html>
